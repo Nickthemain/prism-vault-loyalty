@@ -1,4 +1,4 @@
-# PRISM VAULT // Factory Loyalty & Authenticity Rewards
+# Vidhi // Factory Loyalty & Authenticity Rewards
 
 > **Flagship Physical Goods Authenticity Certification & Factory Loyalty Rewards Web Application**  
 > Bespoke **Crystal-Glass & Tactile Luxury ("Liquid Quartz")** Visual Identity.
